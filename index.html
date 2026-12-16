@@ -1,10 +1,149 @@
 ﻿<!DOCTYPE html>
 
-<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<html lang="en" >
 
 <head>
-    <meta charset="utf-8" />
-    <title></title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Movie Review</title>
+    <style>
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f4f4f4;
+            color: #333333;
+            margin: 0;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #1f2a44;
+            color: white;
+            text-align: center;
+            padding: 30px;
+        }
+
+            header h1 {
+                margin: 0;
+                font-size: 42px;
+            }
+
+        nav {
+            margin-top: 20px;
+        }
+
+            nav a {
+                color: white;
+                text-decoration: none;
+                margin: 0 15px;
+                font-weight: bold;
+            }
+
+                nav a:hover {
+                    color: #ffc107;
+                }
+
+        main {
+            max-width: 900px;
+            
+            margin: 30px auto;
+        }
+
+        section {
+            background-color: white;
+            padding: 25px;
+            margin-bottom: 25px;
+            border-radius: 8px; 
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15); 
+        }
+
+
+        h2 {
+            color: #1f2a44;
+            border-bottom: 2px solid #ffc107;
+            padding-bottom: 8px;
+            margin-top: 2px;
+        }
+
+        a {
+            color: #1f2a44;
+        }
+
+        img {
+            display: block;
+            margin: 15px auto;
+            width: 300px;
+            border-radius: 6px;
+        }
+
+        ol li {
+            margin-bottom: 6px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th td {
+            padding: 10px;
+            text-align: left;
+            border-bottom: 1px solid #dddddd;
+        }
+
+        th {
+            background-color: #1f2a44;
+            color: white;
+        }
+
+        tr:hover td {
+            background-color: #fff6d6;
+        }
+
+        input[type="text"] {
+            width: 300px;
+            padding: 8px;
+            margin: 5px 0 15px 0;
+            border: 1px solid #aaaaaa;
+            border-radius: 4px;
+        }
+
+        textarea {
+            width: 100%;
+            height: 120px;
+            padding: 8px;
+            border: 1px solid #aaaaaa;
+            border-radius: 4px;
+            box-sizing: border-box;
+        }
+
+        button {
+            background-color: #1f2a44;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 4px;
+            font-size: 16px;
+            margin-top: 15px;
+            cursor: pointer;
+        }
+
+            button:hover {
+                background-color: #ffc107;
+                color: #1f2a44;
+            }
+
+
+        iframe {
+            display: block;
+            margin: 15px auto;
+            width: 100%;
+            height: auto;
+            aspect-ratio: 16/9;
+            border: none;
+        }
+    </style>
+
 </head>
 
 <body>
@@ -13,16 +152,17 @@
         <h1>Movie Review</h1>
         <p>Honest movie reviews worth your evening</p>
         <nav>
-            <a> Featured </a>
-            <a> Track List </a>
-            <a> Track Rating </a>
-            <a> Trailer </a>
-            <a> Write your review </a>
+            <a href="#Featured"> Featured </a>
+            <a href="#Tracklist"> Track List </a>
+            <a href="#Trackrating"> Track Rating </a>
+            <a href="#Trailer"> Trailer </a>
+            <a href="#Review"> Write your review </a>
         </nav>
     </header>
 
     <main>
-        <section>
+
+        <section id="Featured">
             <h2>Featured review: Ramayana</h2>
             <img src="https://idlebrain.com/images5/ramayana-creates-historic-record.jpg" alt="Ramayana Movie Poster" />
             <p>Director: Nitesh Tiwari</p>
@@ -36,7 +176,8 @@
             <p>Verdict: 4 out of 5 stars.</p>
             <p>Read more on <a href="https://www.imdb.com">IMDB</a></p>
         </section>
-        <section>
+
+        <section id="Tracklist">
             <h2>Track List</h2>
             <ol>
                 <li>Jai Jai Ram</li>
@@ -49,7 +190,9 @@
                 <li>Shree Hanuman Chalisa</li>
             </ol>
         </section>
-        <section>
+
+        <section id="Trackrating">
+            <h2>Track Rating</h2>
             <table border="1">
                 <thead>
                     <tr><th>No.</th><th>Track</th><th>Rating</th><th>Length</th></tr>
@@ -66,11 +209,13 @@
                 </tbody>
             </table>
         </section>
-        <section>
+
+        <section id="Trailer">
             <h2>Trailer</h2>
             <iframe width="560" height="315" src="https://www.youtube.com/embed/1zip1rNaNYs?si=vciJlobIaDPN0stD" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
         </section>
-        <section>
+
+        <section id="Review">
             <h2>Write Your Own Review</h2>
             <form>
                 <label for="name">Your Name</label><br />
@@ -92,8 +237,11 @@
                 <br />
                 <h3>Your Review</h3>
                 <textarea></textarea>
+                <button type="cancel">Cancel</button>
+                <button type="submit">Submit</button>
             </form>
         </section>
+
     </main>
 
 
